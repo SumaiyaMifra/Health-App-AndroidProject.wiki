@@ -9,4 +9,7 @@ Our project Contains information about Blood Pressure Measurement
 
 # PROJECT PART
 
+* [MockUp Design](https://github.com/SumaiyaMifra/AndroidProjrct/wiki/MockUp)
+* [UML Design](https://github.com/SumaiyaMifra/AndroidProjrct/wiki/UML)
+* [Story Board](https://github.com/SumaiyaMifra/AndroidProjrct/wiki/Story-Board)
 
