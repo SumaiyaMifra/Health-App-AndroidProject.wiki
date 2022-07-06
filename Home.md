@@ -1,4 +1,4 @@
-Welcome to the AndroidProjrct wiki!
+Welcome to the AndroidProject wiki!
 Our project Contains information about Blood Pressure Measurement
 
 # TEAM MEMBERS
